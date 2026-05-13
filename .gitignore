@@ -1,0 +1,39 @@
+
+# Entornos virtuales
+
+venv/
+env/
+.venv/
+
+
+# Caché de Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints/
+
+# Variables de entorno
+
+.env
+
+# Logs
+
+*.log
+
+# IDE
+
+.vscode/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Sistema operativo
+
+.DS_Store
+Thumbs.db

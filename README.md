@@ -1,4 +1,4 @@
-# Pipeline de MLOps: Análisis Multidimensional y PCA (California Housing)
+# Pipeline MLOps: Análisis Multidimensional y PCA (California Housing)
 
 Este proyecto implementa una arquitectura profesional para la reducción de dimensionalidad mediante el **Análisis de Componentes Principales (PCA)**, utilizando el dataset de *California Housing*. 
 
